@@ -12,22 +12,22 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1335,
+  "chain_id": 1337,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "offline_builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -109,9 +109,9 @@
     "install_prefix": "/opt/httpd",
     "ref": "2.4.71",
     "repo": "https://github.com/apache/httpd",
-    "source_date_epoch": 1796178215,
+    "source_date_epoch": 1796190723,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r6 was cut (2026-12-02T02:23:35Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r7 was cut (2026-12-02T05:52:03Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
     "source_prep": [
       "./buildconf --with-apr=/usr/share/apr-1.0 --with-apr-util=/usr/share/apr-1.0 && cp /usr/share/misc/config.guess /usr/share/misc/config.sub build/ && test -x configure"
     ],

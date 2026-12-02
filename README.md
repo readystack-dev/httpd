@@ -6,13 +6,13 @@
 
 # Apache httpd: ReadyStack build kit
 
-The offline build kit for the Docker image `readystack/httpd:2.4.71-CE-ubuntu24.04-r6`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
+The offline build kit for the Docker image `readystack/httpd:2.4.71-CE-ubuntu24.04-r7`. It holds what the image is built from (upstream source, base images, toolchain, pinned dependencies) and the documents, so the image can be rebuilt with no network access (`docker build --network=none`).
 
-- Release: [2.4.71-CE-ubuntu24.04-r6](https://github.com/readystack-dev/httpd/releases/tag/2.4.71-CE-ubuntu24.04-r6)
-- Image: [`docker.io/readystack/httpd:2.4.71-CE-ubuntu24.04-r6`](https://hub.docker.com/r/readystack/httpd/tags), manifest digest `sha256:a48d9e9563bc4e0addde633d074450703c357ad1dfb365cc69a716488dac6553`
+- Release: [2.4.71-CE-ubuntu24.04-r7](https://github.com/readystack-dev/httpd/releases/tag/2.4.71-CE-ubuntu24.04-r7)
+- Image: [`docker.io/readystack/httpd:2.4.71-CE-ubuntu24.04-r7`](https://hub.docker.com/r/readystack/httpd/tags), manifest digest `sha256:239873595482ea85ed343ab3de52e077f675ab7b6d42ac05cfebaba2b177c41f`
 - Product page: https://readystack.dev/products/httpd
 - Source and build recipe: https://readystack.dev/products/httpd/recipe
-- Build trail: https://readystack.dev/products/httpd/trail/2.4.71-CE-ubuntu24.04-r6
+- Build trail: https://readystack.dev/products/httpd/trail/2.4.71-CE-ubuntu24.04-r7
 - Defects: this repository's Issues (defects recorded from 25 November 2026 on) and https://readystack.dev/defects.html?product=httpd
 
 ## The image
@@ -35,7 +35,7 @@ Apache httpd is distributed under its upstream licence (Apache-2.0); the kit con
 
 ## Download
 
-From the [2.4.71-CE-ubuntu24.04-r6 release](https://github.com/readystack-dev/httpd/releases/tag/2.4.71-CE-ubuntu24.04-r6): `ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r6.tar.gz` (560.8 MB), SHA-256 `e228ac5dc31b1f513b95a6f761964fc883333f02cf631eb0314f1f53b7f2eb60`.
+From the [2.4.71-CE-ubuntu24.04-r7 release](https://github.com/readystack-dev/httpd/releases/tag/2.4.71-CE-ubuntu24.04-r7): `ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r7.tar.gz` (557.1 MB), SHA-256 `48e90a3442b87f1ddaf7051150e230bf17a0a4caaca0474a972f20b3800acefe`.
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS
@@ -47,18 +47,18 @@ The rebuild statement is signed with the ReadyStack release key. Check the signa
 
 ```sh
 cosign verify-blob --key https://readystack.dev/keys/cosign.pub \
-  --bundle ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r6.rebuild.json.sigstore ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r6.rebuild.json
+  --bundle ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r7.rebuild.json.sigstore ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r7.rebuild.json
 ```
 
 Unpack with `-p` so file modes are kept, then follow the kit's own README.md and docs/REBUILD.md:
 
 ```sh
-tar -xpzf ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r6.tar.gz
-cd 2.4.71-CE-ubuntu24.04-r6
+tar -xpzf ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r7.tar.gz
+cd 2.4.71-CE-ubuntu24.04-r7
 less README.md docs/REBUILD.md
 ```
 
-The build trail (`ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r6.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
+The build trail (`ReadyStack-httpd-2.4.71-CE-ubuntu24.04-r7.trail.json`, signed the same way, and its Markdown copy) records how this release was built and checked.
 
 ## This repository
 
