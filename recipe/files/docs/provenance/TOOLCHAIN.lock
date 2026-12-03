@@ -9,10 +9,25 @@
       "min_version": "2.6.1-2ubuntu0.8",
       "package": "libexpat1",
       "reason": "USN-9276-1: libexpat1 2.6.1-2ubuntu0.7 -> 2.6.1-2ubuntu0.8"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "libssl3t64",
+      "reason": "USN-9466-1: libssl3t64 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "2.39.3-9ubuntu6.7",
+      "package": "libuuid1",
+      "reason": "USN-9444-1: libuuid1 2.39.3-9ubuntu6.6 -> 2.39.3-9ubuntu6.7"
+    },
+    {
+      "min_version": "3.0.13-0ubuntu3.18",
+      "package": "openssl",
+      "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1337,
+  "chain_id": 1425,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -109,9 +124,9 @@
     "install_prefix": "/opt/httpd",
     "ref": "2.4.71",
     "repo": "https://github.com/apache/httpd",
-    "source_date_epoch": 1796190723,
+    "source_date_epoch": 1796332980,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r7 was cut (2026-12-02T05:52:03Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r8 was cut (2026-12-03T21:23:00Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
     "source_prep": [
       "./buildconf --with-apr=/usr/share/apr-1.0 --with-apr-util=/usr/share/apr-1.0 && cp /usr/share/misc/config.guess /usr/share/misc/config.sub build/ && test -x configure"
     ],
