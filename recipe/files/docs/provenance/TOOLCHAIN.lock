@@ -1,14 +1,14 @@
 {
   "apt_refresh": [
     {
-      "min_version": "2.39-0ubuntu8.12",
+      "min_version": "2.39-0ubuntu8.13",
       "package": "libc6",
-      "reason": "UBUNTU-CVE-2026-84243: libc6 2.39-0ubuntu8.9 -> 2.39-0ubuntu8.12"
+      "reason": "UBUNTU-CVE-2026-136270: libc6 2.39-0ubuntu8.12 -> 2.39-0ubuntu8.13"
     },
     {
-      "min_version": "2.6.1-2ubuntu0.8",
+      "min_version": "2.6.1-2ubuntu0.9",
       "package": "libexpat1",
-      "reason": "USN-9276-1: libexpat1 2.6.1-2ubuntu0.7 -> 2.6.1-2ubuntu0.8"
+      "reason": "UBUNTU-CVE-2026-141595: libexpat1 2.6.1-2ubuntu0.8 -> 2.6.1-2ubuntu0.9"
     },
     {
       "min_version": "3.0.13-0ubuntu3.18",
@@ -27,7 +27,7 @@
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1425,
+  "chain_id": 1526,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -124,9 +124,9 @@
     "install_prefix": "/opt/httpd",
     "ref": "2.4.71",
     "repo": "https://github.com/apache/httpd",
-    "source_date_epoch": 1796332980,
+    "source_date_epoch": 1796793846,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r8 was cut (2026-12-03T21:23:00Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r9 was cut (2026-12-09T05:24:06Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
     "source_prep": [
       "./buildconf --with-apr=/usr/share/apr-1.0 --with-apr-util=/usr/share/apr-1.0 && cp /usr/share/misc/config.guess /usr/share/misc/config.sub build/ && test -x configure"
     ],
