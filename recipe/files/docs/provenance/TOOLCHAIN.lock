@@ -24,10 +24,20 @@
       "min_version": "3.0.13-0ubuntu3.18",
       "package": "openssl",
       "reason": "USN-9466-1: openssl 3.0.13-0ubuntu3.17 -> 3.0.13-0ubuntu3.18"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "gcc-14-base",
+      "reason": "USN-9787-1: gcc-14-base 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
+    },
+    {
+      "min_version": "14.2.0-4ubuntu2~24.04.2",
+      "package": "libgcc-s1",
+      "reason": "USN-9787-1: libgcc-s1 14.2.0-4ubuntu2~24.04.1 -> 14.2.0-4ubuntu2~24.04.2"
     }
   ],
   "build_method": "source-rebuild-c",
-  "chain_id": 1526,
+  "chain_id": 1599,
   "dep_bumps": [],
   "expected_residuals": [],
   "images": [
@@ -124,9 +134,9 @@
     "install_prefix": "/opt/httpd",
     "ref": "2.4.71",
     "repo": "https://github.com/apache/httpd",
-    "source_date_epoch": 1796793846,
+    "source_date_epoch": 1797053125,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r9 was cut (2026-12-09T05:24:06Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
+    "source_date_epoch_provenance": "the time release 2.4.71-CE-ubuntu24.04-r10 was cut (2026-12-12T05:25:25Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 4554c7436049, dated 2026-11-09T03:07:05Z (source.commit_epoch).",
     "source_prep": [
       "./buildconf --with-apr=/usr/share/apr-1.0 --with-apr-util=/usr/share/apr-1.0 && cp /usr/share/misc/config.guess /usr/share/misc/config.sub build/ && test -x configure"
     ],
